@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0B1D2E;
+  --color-on-primary: #F8F7F4;
+  --color-primary-container: #213244;
+  --color-on-primary-container: #E9F1FF;
+  --color-accent: #C9A24B;
+  --color-on-accent: #0B1D2E;
+  --color-accent-soft: #FFEFD4;
+  --color-on-accent-soft: #402D00;
+  --color-tertiary: #B4375A;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-soft: #FFECEE;
+  --color-on-tertiary-soft: #660027;
+  --color-surface: #F8F7F4;
+  --color-on-surface: #0B1D2E;
+  --color-surface-container-low: #F2F1EE;
+  --color-surface-container: #FFFFFF;
+  --color-surface-container-high: #E3E2DF;
+  --color-on-surface-variant: #5B5F64;
+  --color-on-dark-variant: #9CADC3;
+  --color-outline: #C7C6C4;
+  --color-outline-variant: #E3E2DF;
+  --color-success: #1E6B52;
+  --color-on-success: #FFFFFF;
+  --color-prayer-blue: #2B5B84;
+  --color-prayer-white: #F8F7F4;
+  --color-prayer-red: #B4375A;
+  --color-prayer-green: #2E6F56;
+  --color-prayer-gold: #C9A24B;
+
+  --radius-sm: 6px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 80px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-label: "Inter", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --text-display-xl: 3.75rem;
+  --text-display-xl--line-height: 4.25rem;
+  --text-display-xl--letter-spacing: -1px;
+  --text-display-xl--font-weight: 600;
+
+  --text-display-xl-mobile: 2rem;
+  --text-display-xl-mobile--line-height: 2.375rem;
+  --text-display-xl-mobile--letter-spacing: -0.5px;
+  --text-display-xl-mobile--font-weight: 600;
+
+  --text-display-lg: 2.75rem;
+  --text-display-lg--line-height: 3.25rem;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 1.875rem;
+  --text-display-lg-mobile--line-height: 2.25rem;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 2.75rem;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 1.625rem;
+  --text-headline-lg-mobile--line-height: 2rem;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-headline-md: 1.75rem;
+  --text-headline-md--line-height: 2.125rem;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-sm: 1.375rem;
+  --text-headline-sm--line-height: 1.75rem;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 600;
+
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.625rem;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.625rem;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.375rem;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-md--letter-spacing: 0.4px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 0.6875rem;
+  --text-label-sm--line-height: 0.875rem;
+  --text-label-sm--letter-spacing: 0.5px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1rem;
+  --text-mono-sm--letter-spacing: 0px;
+  --text-mono-sm--font-weight: 500;
+
+  --duration-state-change: 200ms;
+  --duration-card-hover: 300ms;
+  --duration-image-glide: 500ms;
+
+  --ease-state-change: ease-out;
+  --ease-card-hover: cubic-bezier(0.2, 0, 0, 1);
+  --ease-image-glide: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Our Sikkim — Himalayan Journeys",
+  "description": "Boutique Sikkim and Eastern Himalayan travel journeys, curated tour packages, and permit-ready itinerary planning from Gangtok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
